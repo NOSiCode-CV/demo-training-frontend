@@ -26,7 +26,7 @@ import { useDepartments } from '@/app/(myapp)/hooks/use-departments'
 import { useRouter } from "next/navigation";
 
 
-export default function PageDepartamentsComponent() {
+export default function PageDepartmentsComponent() {
 
 
   
@@ -105,7 +105,7 @@ useEffect(() => {
 
 
 function goTonew (row?: any): void {
-  router.push(`/departaments/new`);
+  router.push(`/departments/new`);
 }
 
 
@@ -261,7 +261,7 @@ return (
 <IGRPDataTableRowAction>
   <IGRPDataTableButtonLink
   labelTrigger={ `View` }
-  href={ `/departaments/${row.original.id}/view` }
+  href={ `/departments/${row.original.id}/view` }
   variant={ `ghost` }
   icon={ `Eye` }
   className={ cn() }
@@ -270,7 +270,7 @@ return (
 </IGRPDataTableButtonLink>
   <IGRPDataTableButtonLink
   labelTrigger={ `Edit` }
-  href={ `/departaments/${row.original.id}/edit` }
+  href={ `/departments/${row.original.id}/edit` }
   variant={ `ghost` }
   icon={ `Pencil` }
   className={ cn() }

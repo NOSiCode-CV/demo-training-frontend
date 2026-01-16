@@ -8,7 +8,7 @@
 
 import { use, useState, useEffect, useRef } from 'react';
 import { cn, useIGRPMenuNavigation, useIGRPToast } from '@igrp/igrp-framework-react-design-system';
-import DepartmentForm from '@/app/(igrp)/(generated)/departaments/components/departmentform'
+import DepartmentForm from '@/app/(igrp)/(generated)/departments/components/departmentform'
 import { 
   IGRPPageHeader,
 	IGRPButton 
@@ -56,7 +56,7 @@ if (isLoading && !error) {
   title={ `Edit Department` }
   iconBackButton={ `ArrowLeft` }
   showBackButton={ true }
-  urlBackButton={ `/departaments` }
+  urlBackButton={ `/departments` }
   variant={ `h3` }
   
 >

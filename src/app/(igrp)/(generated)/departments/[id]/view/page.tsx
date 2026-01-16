@@ -51,7 +51,7 @@ if (isLoading && !error) {
 
 
 function goToedit (row?: any): void {
-  router.push(`/departaments/${id}/edit`);
+  router.push(`/departments/${id}/edit`);
 }
 
 
@@ -63,7 +63,7 @@ function goToedit (row?: any): void {
   title={ `View Department` }
   iconBackButton={ `ArrowLeft` }
   showBackButton={ true }
-  urlBackButton={ `/departaments` }
+  urlBackButton={ `/departments` }
   variant={ `h3` }
   className={ cn() }
   

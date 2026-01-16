@@ -63,7 +63,7 @@ async function handleSubmitForm (values: z.infer<any>): Promise<void  | undefine
       : 'Department was created successfully',
     type: 'success',
   });
-  router.push('/departaments');
+  router.push('/departments');
 } catch (error: any) {
   igrpToast({
     title: 'Erro',
